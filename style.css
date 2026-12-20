@@ -1,0 +1,38 @@
+:root {
+  color-scheme: light dark;
+  --background: #ffffff;
+  --text: #262626;
+  --link: #8a4a00;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #141414;
+    --text: #ededed;
+    --link: #ffa74b;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.8;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  font-size: 1.6rem;
+  line-height: 1.4;
+}
+
+a {
+  color: var(--link);
+}
