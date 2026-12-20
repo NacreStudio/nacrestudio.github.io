@@ -36,3 +36,24 @@ h1 {
 a {
   color: var(--link);
 }
+
+h2 {
+  margin-top: 2.5rem;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+h3 {
+  margin-top: 1.75rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+ul,
+ol {
+  padding-left: 1.5rem;
+}
+
+li + li {
+  margin-top: 0.35rem;
+}
