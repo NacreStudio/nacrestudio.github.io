@@ -1,7 +1,7 @@
 ---
 layout: default
 title: よりみち 利用規約
-permalink: /terms-of-use/
+permalink: /yorimichi/terms-of-use/
 ---
 
 # よりみち 利用規約

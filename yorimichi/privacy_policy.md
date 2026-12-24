@@ -1,7 +1,7 @@
 ---
 layout: default
 title: よりみち プライバシーポリシー
-permalink: /privacy-policy/
+permalink: /yorimichi/privacy-policy/
 ---
 
 # よりみち プライバシーポリシー
